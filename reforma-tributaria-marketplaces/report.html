@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Reforma Tributária &amp; Marketplaces — A Grande Reconfiguração do E-commerce Brasileiro</title>
+<style>
+  @page {
+    size: A4;
+    margin: 20mm 16mm 18mm 16mm;
+    @bottom-center {
+      content: counter(page);
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      font-size: 8.5pt; color: #8A1A2C; font-weight: bold;
+    }
+    @top-left {
+      content: "Reforma Tributária & Marketplaces — A Grande Reconfiguração do E-commerce";
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      font-size: 7.5pt; color: #9aa0a6;
+    }
+    @top-right {
+      content: "Equity Research — Brasil | Varejo, E-commerce & Tecnologia";
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      font-size: 7.5pt; color: #9aa0a6;
+    }
+  }
+  @page cover { margin: 0; @top-left { content: ""; } @top-right { content: ""; } @bottom-center { content: ""; } }
+
+  :root{
+    --bordo:#8A1A2C; --bordo-l:#C2606E; --navy:#1F3A5F; --navy-l:#5B7CA6;
+    --gold:#B9892E; --teal:#2E7D74; --ink:#222831; --grey:#6B7280; --grey-l:#EAECEF;
+  }
+  * { box-sizing: border-box; }
+  body{
+    font-family:"Helvetica Neue", Arial, sans-serif;
+    color:var(--ink); font-size:10pt; line-height:1.5; margin:0;
+  }
+  h1,h2,h3,h4{ font-family:"Helvetica Neue", Arial, sans-serif; color:var(--navy); }
+  p{ margin:0 0 8pt 0; text-align:justify; }
+  .small{ font-size:8pt; color:var(--grey); }
+  .src{ font-size:7.5pt; color:var(--grey); font-style:italic; margin-top:2pt; }
+  strong{ color:var(--ink); }
+  .accent{ color:var(--bordo); }
+
+  /* ---------- COVER ---------- */
+  .cover{ page:cover; height:297mm; position:relative; color:#fff; }
+  .cover .top{ background:var(--bordo); height:172mm; padding:18mm 16mm 0 16mm; position:relative; }
+  .cover .masthead{ display:flex; justify-content:space-between; align-items:baseline;
+    border-bottom:1.5px solid rgba(255,255,255,.4); padding-bottom:6pt; font-size:8.5pt;
+    letter-spacing:.5px; text-transform:uppercase; }
+  .cover .kicker{ margin-top:26mm; font-size:10pt; letter-spacing:3px; text-transform:uppercase; opacity:.85;}
+  .cover h1{ color:#fff; font-size:30pt; line-height:1.12; margin:6pt 0 0 0; font-weight:800; }
+  .cover .sub{ font-size:13pt; margin-top:10pt; opacity:.95; font-weight:300; max-width:150mm;}
+  .cover .bottom{ padding:9mm 16mm; }
+  .whatbox{ position:absolute; right:16mm; top:104mm; width:78mm; background:#fff; color:var(--ink);
+    border-top:4px solid var(--gold); padding:10pt 12pt; box-shadow:0 6px 18px rgba(0,0,0,.18); font-size:8.6pt;}
+  .whatbox h4{ margin:0 0 6pt 0; color:var(--bordo); font-size:9.5pt; text-transform:uppercase; letter-spacing:.5px;}
+  .whatbox ul{ margin:0; padding-left:14pt; } .whatbox li{ margin-bottom:5pt; }
+  .netnet{ background:#fff; color:var(--ink); border-left:4px solid var(--bordo); padding:10pt 14pt;
+    margin-top:2mm; font-size:9.4pt; }
+  .netnet b.lead{ color:var(--bordo); }
+  .analysts{ display:flex; gap:18pt; margin-top:7mm; font-size:8.4pt; color:var(--ink);}
+  .analysts .a b{ color:var(--navy); }
+
+  /* ---------- SECTIONS ---------- */
+  .section{ page-break-before: always; }
+  .runhdr{ color:var(--grey); font-size:8pt; text-transform:uppercase; letter-spacing:1px;
+    border-bottom:1px solid var(--grey-l); padding-bottom:3pt; margin-bottom:8pt;}
+  h2.title{ font-size:17pt; color:var(--bordo); margin:0 0 4pt 0; font-weight:800;}
+  h3{ font-size:12.5pt; margin:14pt 0 4pt 0; color:var(--navy); }
+  h4.s{ font-size:10.5pt; margin:10pt 0 3pt 0; color:var(--bordo); }
+  .lead{ font-size:10.5pt; color:#333; font-weight:600; margin-bottom:8pt; }
+
+  figure{ margin:10pt 0; text-align:center; page-break-inside:avoid; }
+  figure img{ width:100%; max-width:165mm; border:1px solid var(--grey-l); border-radius:4px; }
+  figcaption{ font-size:8pt; color:var(--grey); margin-top:3pt; text-align:left;
+    border-left:3px solid var(--gold); padding-left:6pt; }
+  .figtitle{ font-weight:bold; color:var(--ink); }
+
+  .twocol{ column-count:2; column-gap:10mm; }
+  .callout{ background:#FBF4F5; border:1px solid #EAD6D9; border-left:4px solid var(--bordo);
+    padding:9pt 11pt; margin:9pt 0; font-size:9.2pt; page-break-inside:avoid;}
+  .callout h4{ margin:0 0 4pt 0; color:var(--bordo); font-size:10pt; }
+  .keybox{ background:var(--navy); color:#fff; padding:10pt 12pt; border-radius:4px; margin:9pt 0; font-size:9.2pt;}
+  .keybox h4{ color:#fff; margin:0 0 5pt 0; }
+
+  table{ width:100%; border-collapse:collapse; font-size:8.6pt; margin:9pt 0; page-break-inside:avoid;}
+  th{ background:var(--navy); color:#fff; padding:5pt 6pt; text-align:left; font-weight:600; }
+  td{ padding:4.5pt 6pt; border-bottom:1px solid var(--grey-l); vertical-align:top; }
+  tr:nth-child(even) td{ background:#F7F8FA; }
+  td.pos{ color:var(--teal); font-weight:bold; } td.neg{ color:var(--bordo); font-weight:bold; }
+
+  .pill{ display:inline-block; padding:1.5pt 7pt; border-radius:10px; font-size:7.6pt; font-weight:bold; color:#fff;}
+  .p-win{ background:var(--teal);} .p-risk{ background:var(--bordo);} .p-neu{ background:var(--navy-l);}
+
+  ul.tight{ margin:4pt 0 8pt 0; padding-left:16pt;} ul.tight li{ margin-bottom:4pt; }
+  ol.tight{ margin:4pt 0 8pt 0; padding-left:16pt;} ol.tight li{ margin-bottom:5pt; }
+  .disc{ font-size:7.4pt; color:#888; line-height:1.35; text-align:justify; }
+  .toc div{ display:flex; justify-content:space-between; border-bottom:1px dotted #ccc; padding:3pt 0; font-size:9.2pt;}
+  .toc .n{ color:var(--bordo); font-weight:bold; }
+</style>
+</head>
+<body>
+
+<!-- ============================== COVER ============================== -->
+<div class="cover">
+  <div class="top">
+    <div class="masthead">
+      <span>Equity Research &nbsp;|&nbsp; Brasil — Varejo, E-commerce &amp; Tecnologia</span>
+      <span>16 de junho de 2026</span>
+    </div>
+    <div class="kicker">Relatório Temático</div>
+    <h1>Reforma Tributária &amp; Marketplaces</h1>
+    <div class="sub">A Grande Reconfiguração do E-commerce Brasileiro — por que sellers, plataformas,
+    software e a indústria precisam se reposicionar antes de 2027</div>
+
+    <div class="whatbox">
+      <h4>O que há neste relatório?</h4>
+      <ul>
+        <li>Mapa dos <b>impactos teóricos, práticos e financeiros</b> da Reforma (IBS/CBS/IS) sobre cada elo do ecossistema;</li>
+        <li>Análise do <b>split payment</b> e da nova <b>responsabilidade das plataformas</b> (LC 214/2025);</li>
+        <li><b>Matriz proprietária de Exposição</b> classificando 8 grupos de agentes;</li>
+        <li>O dilema do <b>D2C</b>: a indústria será incentivada a vender direto? <b>3 cenários</b>;</li>
+        <li>Hipóteses de <b>reconfiguração</b> do e-commerce e análise de sensibilidade.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="netnet">
+      <p style="margin-bottom:6pt"><b class="lead">Net/Net:</b> Neste relatório temático, argumentamos que a Reforma
+      Tributária do consumo — em pleno <b>ano-teste de 2026</b> e com plena vigência prevista para 2033 — é o
+      maior choque estrutural para o e-commerce brasileiro desde a explosão do <i>cross-border</i> em 2020-2021.
+      Três mecanismos concentram a disrupção: (i) o <b>split payment</b>, que recolhe IBS/CBS automaticamente na
+      liquidação financeira; (ii) a <b>responsabilidade tributária das plataformas</b>; e (iii) a
+      <b>não-cumulatividade plena com tributação no destino</b>, que sepulta o ICMS-ST e a guerra fiscal. Em um
+      mercado de <b>~R$235 bilhões</b> (2025), enxergamos um vetor claro de <b>formalização e consolidação</b>:
+      ganham as plataformas líderes, o ecossistema de <i>tax-tech</i>/ERP e os sellers formais; ficam mais
+      expostos o <i>cross-border</i>, o Simples/MEI vendedor de B2B e o varejo sem capacidade digital.</p>
+      <p style="margin-bottom:0">Sobre a <b>indústria</b>, nossa conclusão é não-óbvia: a reforma <b>remove o incentivo
+      puramente tributário ao D2C</b> (a cadeia deixa de ser penalizada por ter mais elos), mas <b>derruba as
+      barreiras operacionais</b> que tornavam a venda direta inviável. O resultado mais provável (cenário-base,
+      40%) não é nem verticalização total nem inércia, e sim <b>hibridização seletiva</b>.</p>
+    </div>
+
+    <div class="analysts">
+      <div class="a"><b>Equity Research — Varejo &amp; Tecnologia</b><br>Brasil<br>research.varejo@exemplo.com</div>
+      <div class="a"><b>Análise Setorial</b><br>E-commerce, Marketplaces &amp; Pagamentos</div>
+      <div class="a"><b>Tributário &amp; Regulatório</b><br>IBS · CBS · IS · Split Payment</div>
+    </div>
+    <p class="small" style="margin-top:6mm; color:#888;">Documento de natureza temática/educacional. Estimativas e
+    cenários são ilustrativos e não constituem recomendação de investimento. Ver isenção de responsabilidade ao final.</p>
+  </div>
+</div>
+
+<!-- ============================== KEY CHARTS ============================== -->
+<div class="section">
+  <div class="runhdr">Reforma Tributária &amp; Marketplaces</div>
+  <h2 class="title">Principais Conclusões em Gráficos</h2>
+  <p class="lead">A Reforma chegou a um ponto de inflexão operacional: 2026 é o ano-teste e a infraestrutura do
+  split payment já está sendo publicada. Os quatro gráficos abaixo resumem o que está por vir.</p>
+
+  <div style="display:flex; gap:8pt;">
+    <figure style="flex:1;"><img src="figures/fig01_ecommerce_gmv.png">
+      <figcaption><span class="figtitle">Figura 1 — Mercado em expansão.</span> O e-commerce cresce sobre uma base
+      tributária reconstruída. <span class="src">Fonte: ABComm/Neotrust (hist.) e Estimativas.</span></figcaption>
+    </figure>
+    <figure style="flex:1;"><img src="figures/fig02_carga_composicao.png">
+      <figcaption><span class="figtitle">Figura 2 — De 5 tributos a um IVA Dual.</span> ICMS, ISS, PIS, COFINS e IPI
+      cedem lugar a IBS+CBS (~26,5%–28%) + IS. <span class="src">Fonte: LC 214/2025 e Estimativas.</span></figcaption>
+    </figure>
+  </div>
+
+  <div style="display:flex; gap:8pt;">
+    <figure style="flex:1;"><img src="figures/fig03_transicao.png">
+      <figcaption><span class="figtitle">Figura 3 — Sete anos de convivência.</span> Dois sistemas rodando em
+      paralelo até 2033 — complexidade dupla no curto prazo. <span class="src">Fonte: EC 132/2023 e Estimativas.</span></figcaption>
+    </figure>
+    <figure style="flex:1;"><img src="figures/fig09_matriz.png">
+      <figcaption><span class="figtitle">Figura 4 — Quem está pronto?</span> Nossa Matriz de Exposição posiciona os
+      agentes por impacto x preparo. <span class="src">Fonte: Estimativas.</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="keybox">
+    <h4>Três frases para guardar</h4>
+    <p style="margin-bottom:4pt">① <b>Formalização forçada:</b> o split payment torna a sonegação operacionalmente
+    inviável dentro das plataformas — o informal perde sua vantagem de preço.</p>
+    <p style="margin-bottom:4pt">② <b>A plataforma vira coletor:</b> com a LC 214/2025, o marketplace responde pelo
+    tributo do seller em situações-chave — isso é custo, mas também um <i>moat</i>.</p>
+    <p style="margin-bottom:0">③ <b>O D2C deixa de ser sobre imposto:</b> a neutralidade da cadeia muda a pergunta de
+    “quanto economizo de tributo?” para “quanto ganho de margem, dados e marca?”.</p>
+  </div>
+</div>
+
+<!-- ============================== EXEC SUMMARY ============================== -->
+<div class="section">
+  <div class="runhdr">Reforma Tributária &amp; Marketplaces</div>
+  <h2 class="title">Sumário Executivo</h2>
+  <p class="lead">A Reforma Tributária não é apenas uma troca de siglas: é a reescrita das regras econômicas que
+  organizam quem vende o quê, para quem e a partir de onde no e-commerce brasileiro. Nossa tese central é que o
+  novo sistema premia <b>escala, formalidade e capacidade tecnológica</b> — e pune fragmentação, informalidade e
+  arbitragem fiscal.</p>
+
+  <h3>Principais constatações — e por que importam agora</h3>
+  <ol class="tight">
+    <li><b>O relógio já está correndo.</b> 2026 é o ano-teste (CBS 0,9% + IBS 0,1%), a regulamentação foi publicada
+    (Decreto nº 12.955/2026; Resolução CGIBS nº 6/2026) e a plataforma técnica do <b>split payment</b> teve a
+    documentação divulgada em junho de 2026, com operação prevista para o 2º semestre. CBS plena e o fim de
+    PIS/COFINS chegam em <b>2027</b>; o IBS escalona de 2029 a 2032; o sistema novo é pleno em <b>2033</b>.</li>
+    <li><b>A plataforma deixa de ser vitrine e passa a ser coletor.</b> A LC 214/2025 (arts. 22–25) atribui ao
+    marketplace responsabilidade pelo recolhimento de IBS/CBS quando o fornecedor está no exterior ou quando o
+    seller nacional não emite documento fiscal — blindando-se quem cumprir corretamente o split.</li>
+    <li><b>A não-cumulatividade plena com tributação no destino</b> elimina o ICMS-ST e a guerra fiscal. Some-se
+    a isso o split payment e teremos um ambiente em que o <b>vendedor informal perde sua principal vantagem</b>
+    (não recolher) — um vetor poderoso de formalização e, por consequência, de consolidação em torno das
+    plataformas que oferecem conformidade “de fábrica”.</li>
+  </ol>
+
+  <h3>Implicações para cada elo</h3>
+  <table>
+    <tr><th style="width:24%">Agente</th><th style="width:13%">Leitura</th><th>Por quê</th></tr>
+    <tr><td><b>Plataformas líderes</b><br>(MELI, Amazon, Magalu)</td><td><span class="pill p-win">Vencedor</span></td>
+      <td>Conformidade vira barreira de entrada; formalização nivela o campo vs. informais; possível alívio de
+      ICMS-ST no 1P. Custo: investimento pesado em <i>tax engine</i> e split.</td></tr>
+    <tr><td><b>Tax-tech / ERP / integradores</b></td><td><span class="pill p-win">Vencedor</span></td>
+      <td>TAM se expande: todo seller precisa reconfigurar fiscal, crédito e split. Convivência de dois sistemas
+      = receita recorrente até 2033.</td></tr>
+    <tr><td><b>Sellers formais</b><br>(Lucro Real/Presumido)</td><td><span class="pill p-neu">Neutro/Positivo</span></td>
+      <td>Ganham crédito pleno de insumos e simplicidade; perdem o “float” tributário com o split.</td></tr>
+    <tr><td><b>Indústria / Marcas</b></td><td><span class="pill p-neu">Misto</span></td>
+      <td>Barreiras operacionais ao D2C caem, mas o incentivo tributário ao D2C também — ver cenários.</td></tr>
+    <tr><td><b>Sellers Simples / MEI</b></td><td><span class="pill p-risk">Mais expostos</span></td>
+      <td>Crédito limitado torna o vendedor B2B menos atrativo; o regime híbrido opcional ajuda, mas adiciona
+      complexidade. B2C puro é menos afetado.</td></tr>
+    <tr><td><b>Cross-border</b><br>(Shein, Shopee, AliExpress)</td><td><span class="pill p-risk">Mais expostos</span></td>
+      <td>IBS/CBS sobre importação + Remessa Conforme equalizam a concorrência; plataforma responde como
+      substituta pelo fornecedor estrangeiro.</td></tr>
+  </table>
+
+  <div class="callout">
+    <h4>A pergunta-chave do relatório: a indústria irá ao consumidor direto?</h4>
+    <p style="margin-bottom:0">Atribuímos <b>40% ao Cenário C (Hibridização Seletiva)</b> como base, <b>33% ao
+    Cenário B (Neutralidade)</b> e <b>27% ao Cenário A (D2C Acelerado)</b>. A reforma desmonta o argumento
+    tributário do D2C — mas, ao simplificar a operação multiestadual e transferir o ônus fiscal para a plataforma,
+    remove justamente o atrito que mantinha a indústria longe do consumidor. O desfecho dependerá menos de
+    impostos e mais de conflito de canal, logística e capacidade de marca. Detalhamos nas páginas finais.</p>
+  </div>
+</div>
+
+<!-- ============================== PRIMER ============================== -->
+<div class="section">
+  <div class="runhdr">A Reforma em 5 Pontos</div>
+  <h2 class="title">A Reforma em 5 Pontos: o que muda na mecânica do imposto</h2>
+  <p class="lead">Antes de falar de marketplaces, é preciso entender os cinco vetores que tornam esta reforma
+  diferente de qualquer mudança tributária anterior. Eles explicam por que o impacto será estrutural, não marginal.</p>
+
+  <h3>1. Do caos para o IVA Dual (IBS + CBS) e o IS</h3>
+  <p>O Brasil substitui <b>cinco tributos sobre o consumo</b> (ICMS estadual, ISS municipal, e os federais PIS,
+  COFINS e IPI) por um <b>IVA Dual</b>: o <b>IBS</b> (Imposto sobre Bens e Serviços, de estados e municípios,
+  alíquota de referência ~18,7%) e a <b>CBS</b> (Contribuição sobre Bens e Serviços, federal, ~9,3%), somando uma
+  <b>alíquota de referência estimada entre ~26,5% e 28%</b>. Cria-se ainda o <b>Imposto Seletivo (IS)</b>, o
+  “imposto do pecado”, sobre bens nocivos à saúde e ao meio ambiente. Para o e-commerce, a mudança crucial não é
+  o tamanho da alíquota — é a <b>mudança de natureza</b> do imposto.</p>
+
+  <h3>2. Não-cumulatividade plena: o crédito que destrava a cadeia</h3>
+  <p>Hoje, parte relevante da carga (PIS/COFINS cumulativos em certos regimes, IPI, e as distorções do ICMS-ST)
+  “gruda” no produto e não vira crédito recuperável. O novo sistema adota <b>não-cumulatividade plena</b>: cada
+  elo recolhe imposto apenas sobre o <b>valor que adiciona</b>, creditando-se de tudo que pagou na etapa anterior.
+  Como mostramos na Figura 6, isso significa que <b>o número de elos da cadeia deixa de ser penalizado
+  tributariamente</b> — fato central para a discussão de D2C.</p>
+
+  <h3>3. Tributação no destino: o fim da guerra fiscal e do ICMS-ST</h3>
+  <p>O imposto passa a pertencer ao <b>estado onde o consumo acontece</b>, não onde a mercadoria sai. Isso
+  desmonta dois pilares da logística atual do e-commerce: (i) a <b>guerra fiscal</b>, que levava players a
+  instalar centros de distribuição em estados com benefício (ES, SC, GO, MG); e (ii) a <b>substituição
+  tributária (ICMS-ST)</b>, em que a indústria recolhia antecipadamente o imposto de toda a cadeia sobre uma
+  margem presumida. <b>Com a ST extinta, decisões de localização de CDs voltarão a ser sobre logística pura</b>,
+  não sobre tributo.</p>
+
+  <figure><img src="figures/fig03_transicao.png">
+    <figcaption><span class="figtitle">Figura 5 — A transição é longa e dupla.</span> Entre 2026 e 2033, empresas e
+    plataformas operam dois sistemas simultaneamente — fonte de custo e de oportunidade para o software fiscal.
+    <span class="src">Fonte: EC 132/2023, LC 214/2025 e Estimativas (intensidade conceitual).</span></figcaption>
+  </figure>
+
+  <h3>4. Split Payment: o imposto recolhido na hora</h3>
+  <p>Talvez o ponto mais subestimado. No <b>split payment</b>, o valor do IBS/CBS é <b>segregado e recolhido ao
+  fisco no momento da liquidação financeira</b> da transação — automaticamente, antes de o dinheiro chegar ao
+  vendedor. A documentação técnica da plataforma pública foi divulgada em junho de 2026, com início no 2º
+  semestre. Para o e-commerce, onde o pagamento já é digital e intermediado, o split é <b>nativo</b>: a infra de
+  adquirência e dos marketplaces é o lugar perfeito para implementá-lo.</p>
+
+  <h3>5. Transparência e regimes especiais</h3>
+  <p>O imposto passa a ser cobrado <b>“por fora”</b> (destacado, não embutido no preço), aumentando a
+  transparência e mudando como o preço é exibido. Criam-se o <b>nanoempreendedor</b> (isenção de IBS/CBS para
+  faturamento até ~R$40,5 mil/ano) e mantém-se o <b>Simples Nacional</b> — porém com o conhecido limite de
+  transferência de crédito, e agora com a opção de um <b>regime híbrido</b>.</p>
+
+  <div class="callout">
+    <h4>Por que isto é diferente</h4>
+    <p style="margin-bottom:0">Reformas anteriores mexeram em alíquotas. Esta muda <b>a quem o imposto pertence</b>
+    (destino), <b>quando é pago</b> (split, na liquidação), <b>quem paga</b> (a plataforma, em casos-chave) e
+    <b>como o crédito flui</b> (não-cumulatividade plena). São quatro mudanças de mecânica que, combinadas,
+    reescrevem a economia do setor.</p>
+  </div>
+</div>
+
+<!-- ============================== SPLIT & PLATAFORMA ============================== -->
+<div class="section">
+  <div class="runhdr">Split Payment &amp; Responsabilidade das Plataformas</div>
+  <h2 class="title">Split Payment e a Plataforma como Coletor de Imposto</h2>
+  <p class="lead">Estes dois mecanismos, juntos, são a razão pela qual a reforma será sentida mais cedo e mais
+  forte no e-commerce do que no varejo físico. Eles transformam o marketplace de uma vitrine em um agente do fisco.</p>
+
+  <figure><img src="figures/fig04_split_payment.png">
+    <figcaption><span class="figtitle">Figura 6 — O fluxo do split payment.</span> O imposto é separado e recolhido
+    na liquidação; o seller recebe o valor já líquido. <span class="src">Fonte: Manual RFB/CGIBS e Estimativas.</span></figcaption>
+  </figure>
+
+  <h3>O que o split muda na prática</h3>
+  <ul class="tight">
+    <li><b>Fim do “float” tributário do seller.</b> Hoje o vendedor recolhe o imposto no mês seguinte e, nesse
+    intervalo, financia capital de giro com dinheiro que é do fisco. Com o split, esse caixa <b>desaparece no
+    instante da venda</b> (Figura 14). É um ajuste de capital de giro que pode pressionar sellers descapitalizados.</li>
+    <li><b>Sonegação operacionalmente inviável.</b> Não há como “esquecer” de recolher: o sistema retém na fonte.
+    Isso <b>elimina a vantagem de preço do informal</b> dentro das plataformas — efeito de formalização que
+    favorece os compliant.</li>
+    <li><b>Conciliação financeira vira ativo crítico.</b> Cada transação passa a ter um componente fiscal
+    segregado que precisa ser reconciliado. Plataformas e <i>integradores</i> com motores fiscais robustos ganham
+    vantagem; os demais terão atrito e erro.</li>
+  </ul>
+
+  <h3>Quando a plataforma vira responsável tributária</h3>
+  <p>A LC 214/2025 (arts. 22 a 25) define a <b>plataforma digital</b> como aquela que intermedia e controla ao
+  menos um elemento essencial da operação (cobrança, pagamento, termos ou entrega) — e lhe atribui
+  responsabilidade em situações específicas:</p>
+
+  <figure><img src="figures/fig05_responsabilidade.png">
+    <figcaption><span class="figtitle">Figura 7 — A escada da responsabilidade.</span> Cumprir o split corretamente
+    desonera a plataforma da diferença; falhar, ou intermediar fornecedor estrangeiro/sem nota, traz
+    responsabilidade. <span class="src">Fonte: LC 214/2025, arts. 22–25, e Estimativas.</span></figcaption>
+  </figure>
+
+  <div class="keybox">
+    <h4>O paradoxo do moat regulatório</h4>
+    <p style="margin-bottom:0">A responsabilidade tributária é um <b>custo</b> — mas também é a maior <b>barreira de
+    entrada</b> criada para o setor em uma década. Cumprir split payment, gestão de crédito, responsabilidade
+    solidária e a tabela de classificação tributária do IBS/CBS exige escala e tecnologia que pequenos players e
+    plataformas improvisadas não têm. <b>A conformidade vira produto</b> — e as líderes vendem isso ao seller como
+    conveniência.</p>
+  </div>
+</div>
+
+<!-- ============================== SELLERS ============================== -->
+<div class="section">
+  <div class="runhdr">Impactos para os Sellers</div>
+  <h2 class="title">Sellers: Impactos Teóricos, Práticos e Financeiros</h2>
+  <p class="lead">O seller é o elo mais numeroso e heterogêneo do ecossistema — de um MEI vendendo capinhas a uma
+  marca consolidada com loja em cinco marketplaces. A reforma os afeta de forma desigual, e o divisor de águas é
+  o <b>regime tributário</b> e o <b>tipo de cliente</b> (B2C vs. B2B).</p>
+
+  <h3>Impacto teórico: a neutralidade muda a lógica de precificação</h3>
+  <p>Em tese, com não-cumulatividade plena, o seller passa a se creditar de <b>todos os insumos</b> tributados —
+  frete, embalagem, comissões da plataforma, software, marketing. Para quem compra muito de fornecedores no
+  regime regular, isso <b>reduz o custo tributário efetivo</b>. A precificação “por fora” também muda a vitrine:
+  o preço exibido e o imposto passam a ser explícitos, o que pode afetar percepção de preço e conversão.</p>
+
+  <h3>Impacto prático: reconfiguração total do back-office</h3>
+  <ul class="tight">
+    <li><b>Cadastro fiscal refeito:</b> cada SKU precisa de classificação tributária correta no novo código IBS/CBS;</li>
+    <li><b>Gestão de crédito ativa:</b> deixar crédito “na mesa” passa a ser perda direta de margem;</li>
+    <li><b>Integração com split:</b> conciliar o valor líquido recebido com o imposto retido em cada pedido;</li>
+    <li><b>Convivência de dois sistemas</b> (2026–2033): emitir e apurar no modelo antigo e novo ao mesmo tempo.</li>
+  </ul>
+
+  <h3>Impacto financeiro: caixa e margem</h3>
+  <figure><img src="figures/fig14_cashflow.png">
+    <figcaption><span class="figtitle">Figura 8 — O fim do “float”.</span> O capital de giro hoje financiado pelo
+    imposto a recolher some com o split payment — choque de caixa para sellers alavancados.
+    <span class="src">Fonte: Estimativas.</span></figcaption>
+  </figure>
+  <figure><img src="figures/fig12_sensibilidade.png">
+    <figcaption><span class="figtitle">Figura 9 — Sensibilidade da margem.</span> O resultado líquido depende do
+    quanto de custo gera crédito: quem compra de fornecedores no regime regular ganha; quem compra do Simples (ou
+    tem poucos insumos creditáveis) perde. <span class="src">Fonte: Estimativas ilustrativas.</span></figcaption>
+  </figure>
+
+  <h3>O nó do Simples Nacional</h3>
+  <p>Aqui está o ponto mais delicado para o seller pequeno. O Simples mantém a apuração unificada e, com ela, a
+  <b>impossibilidade de transferir crédito cheio</b> ao comprador. Para o <b>seller B2C</b> (que vende ao
+  consumidor final, que não usa crédito), isso é <b>praticamente irrelevante</b>. Mas para o <b>seller B2B</b>
+  (que vende a outras empresas), torna-se um <b>fornecedor menos atrativo</b>: o comprador PJ preferirá quem lhe
+  dá crédito integral.</p>
+
+  <figure><img src="figures/fig07_simples.png">
+    <figcaption><span class="figtitle">Figura 10 — O dilema do Simples.</span> Indiferente no B2C, penalizado no
+    B2B. A reforma trouxe a opção de um <b>regime híbrido</b> (escolha semestral de apurar IBS/CBS no regime
+    regular), mitigando — mas não eliminando — o problema. <span class="src">Fonte: LC 214/2025 e Estimativas.</span></figcaption>
+  </figure>
+
+  <div class="callout">
+    <h4>Conclusão para sellers</h4>
+    <p style="margin-bottom:0"><b>Vencem</b> os sellers formais, intensivos em insumos creditáveis e bem
+    assessorados em tecnologia fiscal. <b>Ficam expostos</b> os informais (perdem a vantagem de não recolher), os
+    descapitalizados (choque de caixa do split) e os Simples que vendem B2B. O <b>nanoempreendedor</b> (isenção
+    até ~R$40,5 mil/ano) protege a base da pirâmide, mas cria um “degrau” a ser administrado no crescimento.</p>
+  </div>
+</div>
+
+<!-- ============================== PLATAFORMAS ============================== -->
+<div class="section">
+  <div class="runhdr">Impactos para as Plataformas</div>
+  <h2 class="title">Plataformas/Marketplaces: Custo, Caixa e o Moat da Conformidade</h2>
+  <p class="lead">As plataformas estão simultaneamente entre os mais expostos (pela nova responsabilidade) e os
+  mais preparados (pela escala e tecnologia). É a combinação que define os vencedores prováveis do setor.</p>
+
+  <figure><img src="figures/fig11_marketshare.png">
+    <figcaption><span class="figtitle">Figura 11 — O ponto de partida.</span> Um mercado já concentrado tende a
+    concentrar mais sob a reforma. <span class="src">Fonte: Estimativas de mercado (participação no GMV).</span></figcaption>
+  </figure>
+
+  <h3>Onde a reforma ajuda a plataforma</h3>
+  <ul class="tight">
+    <li><b>Formalização nivela o campo.</b> O split tira do informal a vantagem de preço — bom para quem sempre
+    operou formal e cobra take-rate sobre base declarada.</li>
+    <li><b>Conformidade como produto.</b> A plataforma que resolve o fiscal “de fábrica” (split, crédito,
+    classificação) transforma uma obrigação em <b>conveniência vendável</b> ao seller — fideliza e justifica
+    take-rate.</li>
+    <li><b>Fim do ICMS-ST e da guerra fiscal</b> simplifica a operação 1P (estoque próprio) e a malha logística,
+    que volta a ser desenhada por eficiência, não por benefício fiscal.</li>
+    <li><b>Barreira de entrada.</b> A complexidade regulatória protege incumbentes contra novos entrantes
+    subescala.</li>
+  </ul>
+
+  <h3>Onde a reforma cobra seu preço</h3>
+  <ul class="tight">
+    <li><b>Responsabilidade tributária</b> (Figura 7): risco e custo de compliance significativos, sobretudo no
+    3P com base pulverizada de sellers e no <i>cross-border</i>.</li>
+    <li><b>Investimento em <i>tax engine</i> e split</b>: reconstrução de sistemas de pagamento e conciliação;</li>
+    <li><b>Pressão sobre take-rate?</b> Não diretamente da reforma — mas a entrada de players e a formalização
+    podem mudar a barganha com sellers; e o split, ao reter imposto, reduz o <i>float</i> que algumas plataformas
+    capturavam no fluxo financeiro.</li>
+    <li><b>Cross-border sob responsabilidade reforçada:</b> plataformas que intermedeiam fornecedores estrangeiros
+    respondem como substitutas — ver seção de cross-border.</li>
+  </ul>
+
+  <div class="keybox">
+    <h4>Leitura de investimento</h4>
+    <p style="margin-bottom:0">Enxergamos as <b>plataformas líderes como vencedoras líquidas</b>: a dor de
+    compliance é real, mas é exatamente ela que ergue o fosso competitivo. Quem tiver <b>tecnologia fiscal,
+    logística própria e relação profunda com sellers</b> (MELI, Amazon, Magalu como referências do mercado) tende
+    a ganhar participação às custas de plataformas subescala, do informal e do cross-border.</p>
+  </div>
+</div>
+
+<!-- ============================== SOFTWARE ============================== -->
+<div class="section">
+  <div class="runhdr">Impactos para o Ecossistema de Software</div>
+  <h2 class="title">Software &amp; Tax-tech: o Vencedor mais Claro da Transição</h2>
+  <p class="lead">Se há um beneficiário inequívoco da reforma, é a camada de software que serve sellers e
+  plataformas — ERPs, hubs de integração, gateways, e sobretudo <i>tax-tech</i>. A razão é simples: complexidade
+  cria demanda, e a transição multiplica a complexidade antes de simplificá-la.</p>
+
+  <figure><img src="figures/fig08_software_tam.png">
+    <figcaption><span class="figtitle">Figura 12 — A onda da transição.</span> A demanda por tecnologia fiscal e de
+    integração atinge o pico justamente quando os dois sistemas convivem (2027–2030).
+    <span class="src">Fonte: Estimativas (índice de demanda).</span></figcaption>
+  </figure>
+
+  <h3>Por que o TAM se expande</h3>
+  <ul class="tight">
+    <li><b>Todo seller precisa reconfigurar:</b> classificação de SKUs, gestão de crédito, apuração dupla;</li>
+    <li><b>Split payment exige integração</b> de adquirência, ERP e marketplace — conciliação fiscal por pedido;</li>
+    <li><b>Convivência 2026–2033</b> = <b>complexidade dupla</b> por sete anos = receita recorrente, não projeto único;</li>
+    <li><b>Risco fiscal aumenta o valor do software:</b> com responsabilidade solidária e split, errar custa caro —
+    o que aumenta a disposição a pagar por soluções confiáveis.</li>
+  </ul>
+
+  <h3>Quem ganha dentro da camada de software</h3>
+  <table>
+    <tr><th style="width:28%">Subsegmento</th><th>Tese</th></tr>
+    <tr><td><b>Tax-tech / motores fiscais</b></td><td>Maior beneficiário: cálculo, classificação, apuração e split
+      viram serviço crítico. Soluções de cálculo tributário e compliance veem demanda estrutural.</td></tr>
+    <tr><td><b>ERPs (PME e enterprise)</b></td><td>Precisam reescrever o módulo fiscal e suportar dois sistemas;
+      ciclo de upgrade compulsório em toda a base — <i>tailwind</i> de retenção e upsell.</td></tr>
+    <tr><td><b>Hubs / integradores de marketplace</b></td><td>Tornam-se ponto de reconciliação do split entre
+      seller, plataforma e fisco — função nova e pegajosa.</td></tr>
+    <tr><td><b>Plataformas de loja (lojas próprias)</b></td><td>Para a indústria que for ao D2C, viram a
+      infraestrutura — relevância cresce nos cenários A e C.</td></tr>
+    <tr><td><b>3PL / fulfillment</b></td><td>Com o fim do ICMS-ST e da guerra fiscal, a malha logística é
+      redesenhada por eficiência; quem operar fulfillment integrado ganha.</td></tr>
+  </table>
+
+  <div class="callout">
+    <h4>O risco do beneficiário</h4>
+    <p style="margin-bottom:0">A única ressalva: a reforma é, no <b>longo prazo</b>, uma agenda de
+    <b>simplificação</b>. Parte da complexidade que hoje sustenta receita de compliance pode <b>diminuir após
+    2033</b>. Mas, dado o tamanho e a duração da transição, a janela de monetização é longa — e a base instalada
+    conquistada agora tende a permanecer.</p>
+  </div>
+</div>
+
+<!-- ============================== INDÚSTRIA / D2C ============================== -->
+<div class="section">
+  <div class="runhdr">Indústria, Marcas &amp; o Dilema do D2C</div>
+  <h2 class="title">A Indústria irá ao Consumidor Direto? O Dilema do D2C</h2>
+  <p class="lead">Esta é a pergunta mais consequente — e a mais contraintuitiva — do relatório. A resposta exige
+  separar dois efeitos opostos que a reforma produz ao mesmo tempo: ela <b>remove o incentivo tributário</b> ao
+  D2C, mas <b>derruba as barreiras operacionais</b> que o inviabilizavam.</p>
+
+  <h3>Efeito 1 — A neutralidade da cadeia retira o argumento tributário do D2C</h3>
+  <p>No sistema atual, encurtar a cadeia (indústria → consumidor, pulando distribuidor e varejo) tinha um
+  <b>bônus tributário</b>: cada elo a mais carregava resíduo cumulativo e as distorções do ICMS-ST (recolhido
+  antecipadamente sobre margem presumida). Com a <b>não-cumulatividade plena</b>, o crédito flui integralmente e
+  <b>o número de elos passa a ser tributariamente neutro</b>. Em outras palavras: a reforma <b>tira da indústria
+  o argumento “vendo direto para economizar imposto”</b>.</p>
+
+  <figure><img src="figures/fig06_cascata_d2c.png">
+    <figcaption><span class="figtitle">Figura 13 — Por que o argumento tributário do D2C enfraquece.</span> À
+    esquerda, o resíduo cumulativo cresce com o nº de elos (hoje). À direita, a não-cumulatividade plena torna o
+    imposto neutro à extensão da cadeia. <span class="src">Fonte: Estimativas ilustrativas.</span></figcaption>
+  </figure>
+
+  <h3>Efeito 2 — Mas a reforma derruba as barreiras operacionais ao D2C</h3>
+  <p>Historicamente, o que impedia a indústria de vender direto não era só margem de canal — era <b>complexidade
+  operacional</b>: gerir ICMS em 27 estados, regras de ST por produto, obrigações acessórias, risco fiscal. A
+  reforma <b>elimina a guerra fiscal, unifica regras nacionalmente e — via split e responsabilidade da plataforma
+  — transfere boa parte do ônus fiscal para o marketplace</b>. Ou seja: vender direto através de um marketplace
+  fica <b>operacionalmente muito mais simples</b>. O atrito que protegia o status quo diminui.</p>
+
+  <div class="keybox">
+    <h4>A síntese do paradoxo</h4>
+    <p style="margin-bottom:0">A reforma <b>desincentiva o D2C pela porta do imposto</b> e o <b>incentiva pela
+    porta da operação</b>. O saldo líquido não é uniforme: depende de cada categoria, do conflito de canal e da
+    capacidade de marca. Por isso, em vez de uma resposta única, avaliamos <b>três cenários</b>.</p>
+  </div>
+
+  <h3>Outras forças que pesam na decisão da indústria</h3>
+  <ul class="tight">
+    <li><b>Conflito de canal:</b> ir ao consumidor irrita distribuidores e grandes varejistas de quem a indústria
+    depende — risco real de retaliação comercial;</li>
+    <li><b>Dados e marca:</b> o D2C dá à indústria o que ela nunca teve — relação e dados de primeira mão do
+    consumidor — valor que cresce independentemente de imposto;</li>
+    <li><b>Custo de servir:</b> D2C significa SAC, logística fracionada, trocas, marketing de performance — SG&amp;A
+    que a indústria tradicionalmente não carrega;</li>
+    <li><b>O Simples ao contrário:</b> como indústria normalmente está no regime regular, ela <b>gera crédito
+    cheio</b> — o que a torna um <b>fornecedor B2B atrativo</b>, reforçando o incentivo a <i>manter</i> o canal
+    de revenda em vez de competir com ele.</li>
+  </ul>
+</div>
+
+<!-- ============================== CENÁRIOS ============================== -->
+<div class="section">
+  <div class="runhdr">Cenários para a Indústria</div>
+  <h2 class="title">Três Cenários para a Indústria no E-commerce Pós-Reforma</h2>
+  <p class="lead">Com base em tudo o que analisamos, projetamos três trajetórias para a relação da indústria com o
+  consumidor final. Não são mutuamente exclusivas por categoria — uma mesma empresa pode seguir caminhos
+  distintos em linhas diferentes de produto.</p>
+
+  <figure><img src="figures/fig10_cenarios.png">
+    <figcaption><span class="figtitle">Figura 14 — Probabilidades atribuídas.</span> Nosso cenário-base é a
+    Hibridização Seletiva. <span class="src">Fonte: Estimativas (probabilidade subjetiva).</span></figcaption>
+  </figure>
+
+  <h3><span class="pill p-risk">27%</span> &nbsp; Cenário A — D2C Acelerado</h3>
+  <p>A simplificação operacional vence o argumento tributário. Com a plataforma assumindo o fisco e o sistema
+  unificado nacionalmente, a indústria conclui que <b>vender direto ficou fácil demais para ignorar</b>. Marcas
+  fortes em <b>beleza, vestuário, eletroeletrônicos e alimentos premium</b> lançam operações D2C agressivas via
+  marketplaces e lojas próprias, capturando margem de canal e dados. <b>Quem perde:</b> distribuidores e
+  varejistas tradicionais, espremidos. <b>Gatilho para este cenário:</b> sucesso visível de marcas pioneiras +
+  pressão de cross-border empurrando a indústria a controlar o relacionamento com o cliente.</p>
+
+  <h3><span class="pill p-neu">33%</span> &nbsp; Cenário B — Neutralidade Tributária</h3>
+  <p>O efeito 1 domina: como a cadeia ficou tributariamente neutra, <b>some o motivo para mexer no que funciona</b>.
+  A indústria, avessa a conflito de canal e a carregar SG&amp;A de varejo, <b>preserva a estrutura de distribuição
+  atual</b>. O D2C permanece marginal e tático. Como a indústria gera crédito cheio, ela segue <b>fornecedor B2B
+  preferencial</b> — o que reforça a manutenção dos elos. <b>Quem ganha:</b> distribuidores e varejistas
+  permanecem relevantes. <b>Gatilho:</b> retaliação comercial dos canais + dificuldade da indústria em operar
+  varejo digital com excelência.</p>
+
+  <h3><span class="pill p-win">40%</span> &nbsp; Cenário C — Hibridização Seletiva (nosso base)</h3>
+  <p>O desfecho mais provável combina os dois efeitos de forma <b>cirúrgica por categoria e objetivo</b>. A
+  indústria usa o D2C/marketplace para o que ele faz de melhor — <b>lançamentos, linhas premium, edições
+  limitadas, captura de dados e construção de marca</b> — enquanto <b>mantém a distribuição tradicional</b> para o
+  grosso do volume e do alcance capilar. O imposto deixou de ser o critério; a decisão passa a ser de
+  <b>estratégia de marca e de canal</b>. Surge uma nova geração de operações D2C “de marca”, e os marketplaces se
+  tornam <b>vitrine oficial</b> das indústrias, não apenas dos revendedores.</p>
+
+  <table>
+    <tr><th>Dimensão</th><th>A — D2C Acelerado</th><th>B — Neutralidade</th><th>C — Hibridização (base)</th></tr>
+    <tr><td>Probabilidade</td><td>27%</td><td>33%</td><td><b>40%</b></td></tr>
+    <tr><td>Driver dominante</td><td>Simplificação operacional</td><td>Neutralidade tributária</td><td>Estratégia de marca/dados</td></tr>
+    <tr><td>Distribuidores</td><td class="neg">Perdem muito</td><td class="pos">Preservados</td><td>Pressão seletiva</td></tr>
+    <tr><td>Varejo tradicional</td><td class="neg">Mais espremido</td><td class="pos">Estável</td><td>Coexistência</td></tr>
+    <tr><td>Marketplaces</td><td class="pos">Ganham sellers-marca</td><td>Neutro</td><td class="pos">Vitrine das marcas</td></tr>
+    <tr><td>Software/lojas</td><td class="pos">Forte demanda D2C</td><td>Neutro</td><td class="pos">Demanda seletiva</td></tr>
+  </table>
+
+  <div class="callout">
+    <h4>Conclusão sobre a indústria</h4>
+    <p style="margin-bottom:0">A reforma <b>não “empurra” a indústria para o D2C por causa de imposto</b> — ao
+    contrário, neutraliza esse argumento. Mas, ao remover o atrito operacional e transferir o fisco para a
+    plataforma, <b>abre a porta para que a indústria vá direto quando quiser, pelos motivos certos</b> (marca,
+    dados, margem em nichos premium). O resultado mais provável é uma <b>hibridização</b>: não o fim dos
+    intermediários, mas a sua <b>especialização</b> — e marcas cada vez mais presentes diretamente, de forma
+    seletiva, nas plataformas.</p>
+  </div>
+</div>
+
+<!-- ============================== RECONFIGURAÇÃO ============================== -->
+<div class="section">
+  <div class="runhdr">Reconfiguração do Mercado</div>
+  <h2 class="title">Reconfiguração do Mercado e Hipóteses para o E-commerce</h2>
+  <p class="lead">Juntando todas as peças, projetamos como o tabuleiro do e-commerce brasileiro tende a se
+  rearranjar ao longo da transição. Cinco hipóteses estruturam nossa visão.</p>
+
+  <h3>Hipótese 1 — Formalização e consolidação caminham juntas</h3>
+  <p>O split payment e a responsabilidade da plataforma tornam a informalidade inviável <i>dentro</i> dos
+  marketplaces. O vendedor informal perde a vantagem de preço; o pequeno desestruturado enfrenta custo de
+  compliance. O resultado natural é <b>migração de volume para plataformas que entregam conformidade pronta</b> —
+  ou seja, <b>concentração</b>. O mercado, já liderado por poucos players, tende a concentrar mais.</p>
+
+  <h3>Hipótese 2 — O cross-border perde sua vantagem estrutural</h3>
+  <figure><img src="figures/fig13_crossborder.png">
+    <figcaption><span class="figtitle">Figura 15 — A equalização do cross-border.</span> Da isenção de fato à
+    tributação plena por IBS/CBS, a política caminha para nivelar a concorrência com o varejo nacional.
+    <span class="src">Fonte: Remessa Conforme, LC 214/2025 e Estimativas.</span></figcaption>
+  </figure>
+  <p>Com IBS/CBS incidindo sobre a importação e a plataforma respondendo pelo fornecedor estrangeiro, a
+  arbitragem que sustentou a explosão de Shein/Shopee/AliExpress diminui. Isso <b>devolve competitividade ao
+  seller nacional</b> e à indústria local — um vetor relevante para os Cenários A e C do D2C.</p>
+
+  <h3>Hipótese 3 — A logística volta a ser sobre logística</h3>
+  <p>Sem guerra fiscal e sem ICMS-ST, a decisão de onde instalar CDs deixa de ser fiscal e volta a ser de
+  <b>eficiência e nível de serviço</b>. Esperamos racionalização de malhas hoje desenhadas por benefício
+  tributário e valorização de quem opera <b>fulfillment integrado e rápido</b>.</p>
+
+  <h3>Hipótese 4 — A transição é um “imposto de complexidade” no curto prazo</h3>
+  <p>Entre 2026 e ~2030, a convivência de dois sistemas eleva custos administrativos de todos — e premia quem tem
+  tecnologia. É o melhor momento da década para <i>tax-tech</i>, ERPs e integradores (Figura 12), e o pior para
+  quem opera no improviso.</p>
+
+  <h3>Hipótese 5 — O consumidor vê preços mais transparentes (e, talvez, diferentes)</h3>
+  <p>Com o imposto “por fora”, o consumidor passa a enxergar o tributo destacado. A carga setorial líquida pode
+  subir ou cair conforme a categoria e o creditamento; categorias com cesta básica/reduções podem ficar
+  relativamente mais baratas, enquanto serviços e itens sem muito crédito de insumo podem sentir a alíquota cheia.</p>
+
+  <div class="keybox">
+    <h4>O quadro consolidado</h4>
+    <p style="margin-bottom:0">Um e-commerce <b>mais formal, mais concentrado, menos dependente de arbitragem
+    fiscal (interna e externa) e mais intensivo em tecnologia</b>. Dentro dele, as marcas ganham presença direta de
+    forma seletiva, os intermediários se especializam, e a conformidade vira o principal diferencial competitivo
+    das plataformas.</p>
+  </div>
+</div>
+
+<!-- ============================== MATRIZ / FRAMEWORK ============================== -->
+<div class="section">
+  <div class="runhdr">Framework Proprietário</div>
+  <h2 class="title">Matriz de Exposição à Reforma — Quem Está Pronto?</h2>
+  <p class="lead">Para sintetizar a análise, desenvolvemos uma <b>Matriz de Exposição</b> que posiciona cada grupo
+  de agentes em dois eixos: o <b>impacto</b> que a reforma traz e o <b>preparo/capacidade de adaptação</b> de cada
+  um. O cruzamento revela vencedores prováveis e os mais expostos.</p>
+
+  <figure><img src="figures/fig09_matriz.png">
+    <figcaption><span class="figtitle">Figura 16 — Matriz de Exposição à Reforma.</span> Alto impacto + alto
+    preparo = vencedores prováveis (tax-tech, plataformas líderes). Alto impacto + baixo preparo = mais expostos
+    (cross-border, Simples/MEI). <span class="src">Fonte: Estimativas.</span></figcaption>
+  </figure>
+
+  <h3>Leitura da matriz</h3>
+  <ul class="tight">
+    <li><b>Quadrante vencedor (alto impacto, alto preparo):</b> <i>tax-tech</i>/ERP/integradores e plataformas
+    líderes. A reforma os afeta muito — e eles têm tecnologia e escala para transformar a dor em vantagem.</li>
+    <li><b>Quadrante de risco (alto impacto, baixo preparo):</b> <i>cross-border</i> e Simples/MEI vendedores de
+    B2B. Sofrem a maior mudança relativa com menor capacidade de resposta.</li>
+    <li><b>Meio-termo:</b> a <b>indústria/marcas</b> tem impacto e preparo médios — sua posição final depende do
+    cenário de D2C que prevalecer. Sellers formais têm bom preparo e impacto gerenciável.</li>
+    <li><b>Cauda:</b> varejo tradicional sem digital e parte dos distribuidores correm o risco de <b>ficar para
+    trás</b> à medida que a formalização e a tecnologia avançam.</li>
+  </ul>
+
+  <table>
+    <tr><th>Grupo</th><th>Impacto</th><th>Preparo</th><th>Veredito</th></tr>
+    <tr><td>Tax-tech / ERP / integradores</td><td>Alto</td><td>Alto</td><td class="pos">Vencedor</td></tr>
+    <tr><td>Plataformas líderes</td><td>Alto</td><td>Alto</td><td class="pos">Vencedor</td></tr>
+    <tr><td>Sellers formais</td><td>Médio</td><td>Médio-Alto</td><td>Neutro/Positivo</td></tr>
+    <tr><td>Indústria / Marcas</td><td>Médio-Alto</td><td>Médio</td><td>Depende do cenário</td></tr>
+    <tr><td>Distribuidores / atacado</td><td>Médio</td><td>Médio-Baixo</td><td>Pressão</td></tr>
+    <tr><td>Sellers Simples / MEI (B2B)</td><td>Alto</td><td>Baixo</td><td class="neg">Mais expostos</td></tr>
+    <tr><td>Cross-border</td><td>Alto</td><td>Baixo-Médio</td><td class="neg">Mais expostos</td></tr>
+    <tr><td>Varejo tradicional sem digital</td><td>Médio</td><td>Baixo</td><td class="neg">Em risco</td></tr>
+  </table>
+</div>
+
+<!-- ============================== RISCOS ============================== -->
+<div class="section">
+  <div class="runhdr">Riscos &amp; Incertezas</div>
+  <h2 class="title">Riscos e Incertezas da Tese</h2>
+  <p class="lead">Nossa análise repousa sobre uma regulamentação ainda em construção e sobre respostas
+  comportamentais que só o tempo confirmará. Listamos os principais riscos à tese.</p>
+
+  <h4 class="s">Risco regulatório e de calibragem</h4>
+  <p>A <b>alíquota de referência</b> (~26,5%–28%) ainda será calibrada e há uma “trava” de carga até 2033. Mudanças
+  em regimes específicos, listas de exceção, cesta básica e <i>cashback</i> podem alterar materialmente o impacto
+  por categoria. O desenho final do <b>split payment</b> e das obrigações das plataformas pode ser mais brando ou
+  mais severo do que o assumido aqui.</p>
+
+  <h4 class="s">Risco de implementação tecnológica</h4>
+  <p>O split payment depende de uma plataforma pública integrando adquirentes, marketplaces e fisco. Atrasos,
+  falhas de conciliação ou exceções operacionais podem adiar os efeitos — postergando tanto a dor quanto a
+  formalização.</p>
+
+  <h4 class="s">Risco comportamental (a parte mais incerta)</h4>
+  <p>A resposta da indústria ao D2C, a tolerância dos canais ao conflito, a velocidade de migração de sellers
+  informais e a reação do consumidor ao preço “por fora” são <b>hipóteses comportamentais</b>. Nossos cenários
+  atribuem probabilidades subjetivas que podem se provar erradas.</p>
+
+  <h4 class="s">Risco de transição (o “imposto de complexidade”)</h4>
+  <p>A convivência de dois sistemas por sete anos pode gerar mais atrito do que projetamos, penalizando margens de
+  toda a cadeia no curto prazo — inclusive das plataformas e do software, caso a complexidade vire ineficiência em
+  vez de receita.</p>
+
+  <h4 class="s">Risco cross-border / geopolítico</h4>
+  <p>A tributação de importações de baixo valor (“taxa das blusinhas”) tem sido objeto de idas e vindas políticas.
+  Reversões podem preservar a vantagem do cross-border por mais tempo do que assumimos, atenuando a Hipótese 2.</p>
+</div>
+
+<!-- ============================== CONCLUSÃO ============================== -->
+<div class="section">
+  <div class="runhdr">Conclusão</div>
+  <h2 class="title">Conclusão: A Reconfiguração já Começou</h2>
+  <p class="lead">A Reforma Tributária do consumo é, para o e-commerce brasileiro, menos um evento e mais um
+  processo — que já começou em 2026 e moldará o setor até 2033 e além.</p>
+
+  <p>Ao longo deste relatório, defendemos que três mecanismos — <b>split payment</b>, <b>responsabilidade das
+  plataformas</b> e <b>não-cumulatividade plena com tributação no destino</b> — combinam-se para produzir um
+  ecossistema <b>mais formal, mais concentrado e mais intensivo em tecnologia</b>. Os <b>sellers</b> se dividem
+  entre formais creditadores (vencedores) e informais/Simples B2B (expostos). As <b>plataformas líderes</b>
+  transformam o custo de compliance em fosso competitivo. O <b>software/tax-tech</b> é o beneficiário mais claro
+  da transição. E a <b>indústria</b> ganha a opção — não a obrigação — de ir ao consumidor direto, com a
+  hibridização seletiva como desfecho mais provável.</p>
+
+  <p>Para o investidor e o operador, a mensagem é de <b>urgência seletiva</b>: a reforma não premia quem espera. As
+  decisões de posicionamento tomadas em 2026–2027 — em tecnologia fiscal, em estratégia de canal, em logística —
+  definirão quem capturará a margem e os dados do novo e-commerce. Como na disrupção do cross-border em
+  2020-2021, <b>os movimentos antecipados tendem a valer mais do que as reações tardias</b>.</p>
+
+  <div class="keybox">
+    <h4>O takeaway final</h4>
+    <p style="margin-bottom:0">A reforma não escolhe vencedores por tamanho, e sim por <b>preparo</b>. Quem dominar
+    a nova mecânica — split, crédito, conformidade — converterá a maior dor regulatória da década na sua maior
+    vantagem competitiva.</p>
+  </div>
+</div>
+
+<!-- ============================== APPENDIX ============================== -->
+<div class="section">
+  <div class="runhdr">Apêndice</div>
+  <h2 class="title">Apêndice: Metodologia, Glossário e Fontes</h2>
+
+  <h3>Metodologia</h3>
+  <p>Este é um relatório <b>temático e educacional</b>. As análises combinam (i) a leitura da legislação e
+  regulamentação publicada (EC 132/2023; LC 214/2025; Decreto nº 12.955/2026; Resolução CGIBS nº 6/2026; manuais
+  de split payment da RFB/CGIBS); (ii) dados de mercado de e-commerce (ABComm/Neotrust e estimativas de
+  participação); e (iii) uma <b>Matriz de Exposição proprietária</b> que pontua, qualitativamente, cada grupo de
+  agentes em dois eixos (impacto da reforma e preparo/capacidade de adaptação).</p>
+  <p>Os números rotulados como <b>“Estimativas”</b> — incluindo a sensibilidade de margem (Figura 9), as
+  probabilidades dos cenários (Figura 14), o índice de demanda por software (Figura 12) e as cargas de
+  cross-border (Figura 15) — são <b>ilustrativos</b>, destinados a comunicar ordens de grandeza e direção de
+  impacto, e não previsões pontuais. As alíquotas de referência (~26,5%–28%) refletem estimativas oficiais em
+  discussão e estão sujeitas a calibragem até 2033.</p>
+
+  <h3>Glossário</h3>
+  <table>
+    <tr><th style="width:22%">Termo</th><th>Definição</th></tr>
+    <tr><td><b>IBS</b></td><td>Imposto sobre Bens e Serviços — IVA de estados e municípios; substitui ICMS e ISS (ref. ~18,7%).</td></tr>
+    <tr><td><b>CBS</b></td><td>Contribuição sobre Bens e Serviços — IVA federal; substitui PIS e COFINS (ref. ~9,3%).</td></tr>
+    <tr><td><b>IS</b></td><td>Imposto Seletivo — “imposto do pecado”, sobre bens nocivos à saúde/meio ambiente.</td></tr>
+    <tr><td><b>IVA Dual</b></td><td>Modelo brasileiro: IBS + CBS operando de forma coordenada, não-cumulativa e no destino.</td></tr>
+    <tr><td><b>Split payment</b></td><td>Segregação e recolhimento automático do imposto na liquidação financeira da transação.</td></tr>
+    <tr><td><b>Não-cumulatividade plena</b></td><td>Direito a crédito de imposto pago em todas as etapas anteriores da cadeia.</td></tr>
+    <tr><td><b>Tributação no destino</b></td><td>O imposto pertence ao local de consumo, não ao de origem da mercadoria.</td></tr>
+    <tr><td><b>ICMS-ST</b></td><td>Substituição tributária: recolhimento antecipado do imposto de toda a cadeia, sobre margem presumida (extinto).</td></tr>
+    <tr><td><b>Nanoempreendedor</b></td><td>Nova figura com isenção de IBS/CBS para faturamento até ~R$40,5 mil/ano.</td></tr>
+    <tr><td><b>Regime híbrido (Simples)</b></td><td>Opção do optante pelo Simples de apurar IBS/CBS no regime regular, com escolha semestral.</td></tr>
+    <tr><td><b>Remessa Conforme</b></td><td>Programa de conformidade para tributação de compras internacionais (cross-border).</td></tr>
+  </table>
+
+  <h3>Linha do tempo da transição</h3>
+  <table>
+    <tr><th>Período</th><th>Marco</th></tr>
+    <tr><td><b>2026</b></td><td>Ano-teste: CBS 0,9% + IBS 0,1% (compensável). Regulamentação e split payment entram em operação no 2º semestre.</td></tr>
+    <tr><td><b>2027</b></td><td>CBS em alíquota plena; extinção de PIS/COFINS; entrada do Imposto Seletivo; nanoempreendedor (CBS).</td></tr>
+    <tr><td><b>2029–2032</b></td><td>IBS escalonado; ICMS e ISS reduzidos progressivamente.</td></tr>
+    <tr><td><b>2033</b></td><td>Sistema novo pleno; ICMS e ISS extintos.</td></tr>
+  </table>
+
+  <h3>Principais fontes consultadas</h3>
+  <p class="small">EC 132/2023 e LC 214/2025 (Planalto); Ministério da Fazenda / CGIBS — regulamentação 2026 e
+  manuais de split payment (RFB/CGIBS); ABComm e Confi/Neotrust (dados de e-commerce); análises públicas de
+  Thomson Reuters, Systax, Machado Meyer, ConJur, Contabilizei e Tax Group sobre IBS/CBS, plataformas digitais e
+  Simples Nacional; reportagens de Exame, CNN Brasil e O Povo sobre tributação de cross-border (Remessa Conforme).
+  Acesso em junho de 2026.</p>
+
+  <hr style="border:none; border-top:1px solid #ddd; margin:14pt 0;">
+  <h3>Isenção de Responsabilidade</h3>
+  <p class="disc">Este documento tem caráter exclusivamente temático, informativo e educacional. Não constitui
+  oferta, recomendação, aconselhamento de investimento, consultoria jurídica ou tributária, nem solicitação de
+  compra ou venda de qualquer valor mobiliário. As empresas eventualmente citadas (Mercado Livre, Amazon,
+  Magazine Luiza, Shopee, Shein, AliExpress, entre outras) servem apenas como referências ilustrativas do mercado
+  e não devem ser interpretadas como recomendação. Estimativas, cenários e probabilidades aqui apresentados são
+  ilustrativos, baseados em premissas que podem não se concretizar, e a legislação tributária encontra-se em
+  processo de regulamentação, sujeita a alterações. O leitor deve buscar assessoria profissional especializada
+  antes de tomar qualquer decisão. As informações foram compiladas de fontes públicas consideradas confiáveis,
+  sem garantia de exatidão ou completude. Documento produzido em 16 de junho de 2026.</p>
+</div>
+
+</body>
+</html>
